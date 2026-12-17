@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": "HiTi 插件市场",
+  "updated": "2026-12-17",
+  "plugins": [
+    {
+      "id": "hello_store",
+      "title": "插件市场示例",
+      "version": "1.0.0",
+      "description": "从 HiTi 插件市场安装的示例插件：在设置里增加一页「插件市场示例」，用来验证市场的下载、安装与卸载链路。",
+      "author": "xixi3548942758-design",
+      "download": "https://github.com/xixi3548942758-design/hiti-plugin-store/releases/download/hello_store-v1.0.0/hello_store.zip",
+      "sha256": "d3877e723b80cf5589960544fef8e5a2cb55cc635cbb16360fa14df0c6cce3e0",
+      "size": 2588,
+      "tags": ["示例"]
+    }
+  ]
+}
